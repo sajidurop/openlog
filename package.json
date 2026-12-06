@@ -1,0 +1,13 @@
+{
+  "name": "openlog",
+  "version": "1.0.0",
+  "description": "Collect logs from anywhere, search them in one place.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
